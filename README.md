@@ -39,8 +39,8 @@ This is a responsive Product Explorer web application built using React.js. The 
 src/
 
 ├── components/  
-│   ├── ProductCard.jsx         # Handles adding new tasks  
-│   ├── SearchBar.jsx         # Displays individual tasks  
+│   ├── ProductCard.jsx         # Display individual product details  
+│   ├── SearchBar.jsx         # Handle search input  
 │   └── index.js             # Exports all components  
             
 ├── App.js                   # Main application component  
