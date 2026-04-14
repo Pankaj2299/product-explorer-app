@@ -3,9 +3,6 @@
 ## 🔗 Live Demo
 https://product-explorer-app-silk.vercel.app
 
-## 🎥 Video Demo
-https://your-google-drive-link
-
 ---
 
 ## 📌 Project Overview
