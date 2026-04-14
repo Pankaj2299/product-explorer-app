@@ -1,7 +1,7 @@
 # Product Explorer App
 
 ## 🔗 Live Demo
-https://your-vercel-link.vercel.app
+https://product-explorer-app-silk.vercel.app
 
 ## 🎥 Video Demo
 https://your-google-drive-link
